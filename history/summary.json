@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 193,
-    "timeDay": 166,
-    "timeWeek": 172,
-    "timeMonth": 204,
-    "timeYear": 186,
+    "timeDay": 355,
+    "timeWeek": 203,
+    "timeMonth": 206,
+    "timeYear": 187,
     "dailyMinutesDown": {
       "2026-06-26": 5,
       "2026-06-25": 124
@@ -32,9 +32,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 149,
-    "timeDay": 162,
-    "timeWeek": 141,
-    "timeMonth": 225,
+    "timeDay": 325,
+    "timeWeek": 168,
+    "timeMonth": 231,
     "timeYear": 149,
     "dailyMinutesDown": {}
   },
@@ -50,9 +50,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 161,
-    "timeDay": 146,
-    "timeWeek": 152,
-    "timeMonth": 179,
+    "timeDay": 174,
+    "timeWeek": 157,
+    "timeMonth": 180,
     "timeYear": 161,
     "dailyMinutesDown": {}
   },
@@ -68,8 +68,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 185,
-    "timeDay": 157,
-    "timeWeek": 209,
+    "timeDay": 163,
+    "timeWeek": 204,
     "timeMonth": 200,
     "timeYear": 185,
     "dailyMinutesDown": {}
@@ -80,15 +80,15 @@
     "icon": "https://creepers.sbs/assets/img/image.png",
     "slug": "run-it-tech-1-year-only-internal-usage",
     "status": "down",
-    "uptime": "45.37%",
+    "uptime": "45.07%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "47.83%",
-    "uptimeYear": "45.37%",
+    "uptimeMonth": "43.72%",
+    "uptimeYear": "45.07%",
     "time": 906,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 954,
+    "timeMonth": 970,
     "timeYear": 906,
     "dailyMinutesDown": {
       "2026-06-26": 5,
@@ -182,7 +182,8 @@
       "2026-08-06": 1440,
       "2026-08-05": 1440,
       "2026-08-04": 404,
-      "2026-12-01": 810,
+      "2026-12-02": 1173,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -207,15 +208,15 @@
     "icon": "https://creepers.sbs/assets/img/image.png",
     "slug": "creepers-sbs-docs",
     "status": "up",
-    "uptime": "38.29%",
+    "uptime": "38.45%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "52.05%",
+    "uptimeYear": "52.39%",
     "time": 507,
-    "timeDay": 550,
-    "timeWeek": 483,
-    "timeMonth": 461,
+    "timeDay": 396,
+    "timeWeek": 470,
+    "timeMonth": 456,
     "timeYear": 507,
     "dailyMinutesDown": {
       "2026-05-25": 830,
@@ -391,8 +392,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -412,7 +412,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 810,
+      "2026-12-02": 1173,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -643,7 +644,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 810,
+      "2026-12-02": 1173,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -874,7 +876,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 810,
+      "2026-12-02": 1173,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -1237,8 +1240,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -1258,7 +1260,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 810,
+      "2026-12-02": 1173,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -1621,8 +1624,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -1637,9 +1639,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 272,
-    "timeDay": 176,
-    "timeWeek": 214,
-    "timeMonth": 259,
+    "timeDay": 208,
+    "timeWeek": 222,
+    "timeMonth": 258,
     "timeYear": 271,
     "dailyMinutesDown": {
       "2025-12-05": 33,
@@ -1658,10 +1660,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.72%",
     "time": 352,
-    "timeDay": 318,
-    "timeWeek": 296,
-    "timeMonth": 319,
-    "timeYear": 350,
+    "timeDay": 298,
+    "timeWeek": 291,
+    "timeMonth": 312,
+    "timeYear": 349,
     "dailyMinutesDown": {
       "2025-12-05": 940,
       "2025-12-04": 543
@@ -1678,11 +1680,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.47%",
-    "time": 1385,
-    "timeDay": 2532,
-    "timeWeek": 1605,
-    "timeMonth": 1529,
-    "timeYear": 1544,
+    "time": 1386,
+    "timeDay": 1755,
+    "timeWeek": 1599,
+    "timeMonth": 1530,
+    "timeYear": 1546,
     "dailyMinutesDown": {
       "2026-06-04": 412,
       "2026-06-05": 381,
