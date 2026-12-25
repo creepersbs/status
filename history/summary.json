@@ -13,7 +13,7 @@
     "time": 193,
     "timeDay": 144,
     "timeWeek": 161,
-    "timeMonth": 191,
+    "timeMonth": 187,
     "timeYear": 184,
     "dailyMinutesDown": {
       "2026-06-26": 5,
@@ -34,7 +34,7 @@
     "time": 148,
     "timeDay": 88,
     "timeWeek": 111,
-    "timeMonth": 143,
+    "timeMonth": 142,
     "timeYear": 148,
     "dailyMinutesDown": {}
   },
@@ -70,7 +70,7 @@
     "time": 184,
     "timeDay": 205,
     "timeWeek": 137,
-    "timeMonth": 172,
+    "timeMonth": 173,
     "timeYear": 184,
     "dailyMinutesDown": {}
   },
@@ -80,11 +80,11 @@
     "icon": "https://creepers.sbs/assets/img/image.png",
     "slug": "run-it-tech-1-year-only-internal-usage",
     "status": "down",
-    "uptime": "40.55%",
+    "uptime": "40.39%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "40.55%",
+    "uptimeYear": "40.39%",
     "time": 906,
     "timeDay": 0,
     "timeWeek": 0,
@@ -182,7 +182,8 @@
       "2026-08-06": 1440,
       "2026-08-05": 1440,
       "2026-08-04": 404,
-      "2026-12-24": 267,
+      "2026-12-25": 9,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -230,15 +231,15 @@
     "icon": "https://creepers.sbs/assets/img/image.png",
     "slug": "creepers-sbs-docs",
     "status": "up",
-    "uptime": "40.98%",
+    "uptime": "41.08%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "58.25%",
+    "uptimeYear": "58.47%",
     "time": 489,
     "timeDay": 298,
     "timeWeek": 257,
-    "timeMonth": 365,
+    "timeMonth": 369,
     "timeYear": 489,
     "dailyMinutesDown": {
       "2026-05-25": 830,
@@ -391,8 +392,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -412,7 +412,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 267,
+      "2026-12-25": 9,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -666,7 +667,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 267,
+      "2026-12-25": 9,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -920,7 +922,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 267,
+      "2026-12-25": 9,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -1283,8 +1286,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -1304,7 +1306,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 267,
+      "2026-12-25": 10,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -1667,8 +1670,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -1705,8 +1707,8 @@
     "time": 348,
     "timeDay": 198,
     "timeWeek": 306,
-    "timeMonth": 295,
-    "timeYear": 347,
+    "timeMonth": 284,
+    "timeYear": 346,
     "dailyMinutesDown": {}
   },
   {
@@ -1714,19 +1716,18 @@
     "url": "https://creeperhub.net",
     "icon": "https://creeperhub.net/logo.png",
     "slug": "creeper-hub",
-    "status": "up",
-    "uptime": "98.15%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "98.17%",
+    "uptimeDay": "99.96%",
     "uptimeWeek": "88.30%",
     "uptimeMonth": "97.31%",
-    "uptimeYear": "97.37%",
-    "time": 1539,
+    "uptimeYear": "97.40%",
+    "time": 1541,
     "timeDay": 1003,
     "timeWeek": 1497,
-    "timeMonth": 1560,
-    "timeYear": 1575,
+    "timeMonth": 1555,
+    "timeYear": 1576,
     "dailyMinutesDown": {
-      "2026-06-05": 141,
       "2026-06-06": 418,
       "2026-06-07": 257,
       "2026-06-08": 70,
@@ -1787,7 +1788,8 @@
       "2026-10-05": 411,
       "2026-12-18": 263,
       "2026-12-21": 467,
-      "2026-12-22": 449
+      "2026-12-22": 449,
+      "2026-12-25": 1
     }
   }
 ]
